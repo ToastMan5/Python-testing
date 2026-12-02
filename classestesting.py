@@ -8,7 +8,19 @@ class Animal:
 
     def __str__(self):
         return f"{self.species = }\n{self.alive = }\n{self.age = }\n{self.health = }\n{self.wisdom = }"
-Joey = Animal(False, "Hi")
+
+class Calc:
+    wisom = 5
+    def addition(self,a,b):
+        return a + b
+    def multiplication(self,a,b):
+        return a * b
+
+Joey = Animal(age=5)
 print(Joey)
 
+print(iter([1,2,3]))
 
+calc = Calc()
+print(calc.addition(5,4))
+print(calc.multiplication(5,4))
